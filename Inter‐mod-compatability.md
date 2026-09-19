@@ -12,4 +12,4 @@ Allomancy also provides [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) 
 Though not updated as frequently as Allomancy, there are two mods that have historically interacted with it:
 
 - [Feruchemy by blits49](https://www.curseforge.com/minecraft/mc-mods/feruchemy-allomancy)
-- [Hemalurgy by leafreynolds](https://www.curseforge.com/minecraft/mc-mods/hemalurgy)
+- [Hemalurgy by leafreynolds](https://www.curseforge.com/minecraft/mc-mods/hemalurgy-lego-allomancy)
