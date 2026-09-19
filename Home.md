@@ -8,6 +8,6 @@ Welcome to the Allomancy wiki!
 
 # For pack makers
 
-- [Datapack features]()
+- [Datapack features]() TK
 
-- [Interactions with other mods]()
+- [Interactions with other mods]() TK
