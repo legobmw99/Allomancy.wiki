@@ -6,8 +6,6 @@ Welcome to the Allomancy wiki!
 
 - [Crafting](https://github.com/legobmw99/Allomancy/wiki/Crafting)
 
-- [Other features]()
-
 # For pack makers
 
 - [Datapack features]()
