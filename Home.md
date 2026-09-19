@@ -8,6 +8,6 @@ Welcome to the Allomancy wiki!
 
 # For pack makers
 
-- [Datapack features]() TK
+- [Datapack features](https://github.com/legobmw99/Allomancy/wiki/Datapack-Features)
 
 - [Interactions with other mods]() TK
