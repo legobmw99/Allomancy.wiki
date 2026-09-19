@@ -10,4 +10,4 @@ Welcome to the Allomancy wiki!
 
 - [Datapack features](https://github.com/legobmw99/Allomancy/wiki/Datapack-Features)
 
-- [Interactions with other mods]() TK
+- [Interactions with other mods](https://github.com/legobmw99/Allomancy/wiki/Inter%E2%80%90mod-compatability) 
