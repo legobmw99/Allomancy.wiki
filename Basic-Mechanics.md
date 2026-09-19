@@ -1,3 +1,5 @@
+This page describes how [Allomancy](https://coppermind.net/wiki/Allomancy) adapts the mechanics found in the Mistborn book series to Minecraft. Minor spoilers for mechanics ahead! 
+
 # Allomancers - Mistings and Mistborn 
 
 In order to use the powers of this mod, you must first have the requisite ability. In other words, you must be an Allomancer. 
