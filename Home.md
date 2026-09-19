@@ -4,7 +4,7 @@ Welcome to the Allomancy wiki!
 
 - [Basic mechanics](https://github.com/legobmw99/Allomancy/wiki/Basic-Mechanics)
 
-- [Crafting]()
+- [Crafting](https://github.com/legobmw99/Allomancy/wiki/Crafting)
 
 - [Other features]()
 
