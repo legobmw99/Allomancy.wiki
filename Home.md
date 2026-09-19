@@ -2,7 +2,7 @@ Welcome to the Allomancy wiki!
 
 # For players
 
-- [Basic mechanics]()
+- [Basic mechanics](https://github.com/legobmw99/Allomancy/wiki/Basic-Mechanics)
 
 - [Crafting]()
 
