@@ -1,0 +1,1 @@
+Allomancy has support for [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) to view all recipes
